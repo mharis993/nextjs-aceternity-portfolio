@@ -11,6 +11,10 @@
 @theme {
     --animate-spotlight: spotlight 2s ease 0.75s 1 forwards;
 
+    --radius-lg: var(--radius);
+    --radius-md: calc(var(--radius) - 2px);
+    --radius-sm: calc(var(--radius) - 4px);
+
     --color-black: #000;
     --color-black-100: #000319;
     --color-black-200: rgba(17, 25, 40, 0.75);
